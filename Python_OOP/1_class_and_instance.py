@@ -49,3 +49,5 @@ print('******* Using method ******')
 
 print(emp1.fullname())
 print(emp2.fullname())
+
+print(Employee.fullname(emp1))
