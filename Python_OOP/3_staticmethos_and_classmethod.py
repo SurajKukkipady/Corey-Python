@@ -27,6 +27,10 @@ class Employee:
         first, last, pay = emp_str.split('-')
         return cls(first, last, pay)
 
+    @staticmethod
+    def is_workday(day):
+        return not day.weekday() == 5 or day.weekday() == 6
+
 emp1 = Employee('John', 'Smith', 500)
 emp2 = Employee('Jane', 'Doe', 900)
 
@@ -41,3 +45,8 @@ new_emp_1 = Employee.from_string(emp_str_1)
 
 print(new_emp_1.fullname())
 print(new_emp_1.email)
+
+import datetime
+my_date = datetime.date.today()
+
+print(Employee.is_workday(my_date))
