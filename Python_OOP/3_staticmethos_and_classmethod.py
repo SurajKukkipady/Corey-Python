@@ -1,5 +1,3 @@
-# Instance variable are
-# Class variable are
 
 class Employee:
 
@@ -22,13 +20,13 @@ class Employee:
 
     @classmethod
     def set_raise_amount(cls, amount):
-        pass
+        cls.raise_amount = amount
 
 emp1 = Employee('John', 'Smith', 500)
 emp2 = Employee('Jane', 'Doe', 900)
 
-print(emp1.pay)
-emp1.apply_raise()
-print(emp1.pay)
+Employee.set_raise_amount(1.05)
 
-print(Employee.num_of_emp)
+print(Employee.raise_amount)
+print(emp1.raise_amount)
+print(emp2.raise_amount)
