@@ -22,6 +22,11 @@ class Employee:
     def set_raise_amount(cls, amount):
         cls.raise_amount = amount
 
+    @classmethod
+    def from_string(cls, emp_str):
+        first, last, pay = emp_str.split('-')
+        return cls(first, last, pay)
+
 emp1 = Employee('John', 'Smith', 500)
 emp2 = Employee('Jane', 'Doe', 900)
 
@@ -30,3 +35,9 @@ Employee.set_raise_amount(1.05)
 print(Employee.raise_amount)
 print(emp1.raise_amount)
 print(emp2.raise_amount)
+
+emp_str_1 = 'John-Smith-500'
+new_emp_1 = Employee.from_string(emp_str_1)
+
+print(new_emp_1.fullname())
+print(new_emp_1.email)
