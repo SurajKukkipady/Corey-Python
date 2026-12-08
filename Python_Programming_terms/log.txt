@@ -1,0 +1,4 @@
+INFO:root:Running add with arguments (5, 3)
+INFO:root:Running subtract with arguments (10, 4)
+INFO:root:Running add with arguments (5, 3)
+INFO:root:Running subtract with arguments (10, 4)
